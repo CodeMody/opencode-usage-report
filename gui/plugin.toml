@@ -1,0 +1,13 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+
+id = "opencode-usage-report"
+name = "OpenCode Usage Report"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Token usage for the current desktop session and its subagent children"
+# server-write is REQUIRED even though the panel only READS usage data: the
+# transport is Server.RequestAsync("POST", ...), and the desktop runtime gates
+# every POST behind the server-write capability. Empirically, removing it
+# breaks the panel with "does not declare required capability server-write".
+capabilities = ["server-rpc", "network", "server-write"]
