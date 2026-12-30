@@ -6,7 +6,7 @@ all its descendant subagent sessions, recursively** (arbitrary depth via
 `parent_id`), rendering a detailed markdown report — session tree, totals,
 per-model breakdown, and a best-effort cost estimate.
 
-![Token Usage panel](assets/screenshot.png)
+![Token Usage panel](assets/screenshot.png?v=2)
 *The desktop "Token Usage" panel: per-session cards with no-cache and with-cache totals.*
 
 ## Surfaces
